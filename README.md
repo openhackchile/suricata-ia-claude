@@ -121,7 +121,7 @@ sudo grep '"event_type":"alert"' /var/log/suricata/eve.json | tail -n 20 | jq -c
 Instala Claude en la instancia EC2 y agrégalo al `PATH` del sistema:
 
 ```bash
-curl -fsSL [https://claude.ai/install.sh](https://claude.ai/install.sh) | bash
+curl -fsSL https://claude.ai/install.sh | bash
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
 claude --version
 ```
